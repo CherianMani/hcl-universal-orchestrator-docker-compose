@@ -68,11 +68,11 @@ Before you begin verify that your environment meets the following requirements. 
 * Registry Certificates: Download the required SSL/TLS certificate from the container registry, and save it to the `cert` directory in your home directory before you run the installation.
 * Hardware requirements
 
-| Hardware resource | HCL Universal Orchestrator | Additional: Agentic AI builder | Additional: AI pilot |
-| :---: | :---: | :---: | :---: |
-| RAM | 16 GB | 4 GB | 6 GB |
-| CPU | 4 cores | 2 cores | 2 cores |
-| Disk space | 50 GB | 18 GB | 2 GB |
+| Hardware resource | HCL Universal Orchestrator | Additional: Agentic AI builder |
+| :---: | :---: | :---: |
+| RAM | 16 GB | 4 GB |
+| CPU | 4 cores | 2 cores |
+| Disk space | 50 GB | 18 GB |
 
 These values represent the minimum system requirements. You can tune the resource limits in Docker compose based on your specific requirements.
 
